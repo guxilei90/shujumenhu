@@ -1,0 +1,53 @@
+.container {
+  width: 100%;
+  margin-top: 36px;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0d1c3c;
+  margin-bottom: 16px;
+}
+
+.tabsRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tabPill {
+  background-color: #ffffff;
+  border: 1px solid #e5e8f0;
+  border-radius: 24px;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d2129;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+  transition: all 0.2s ease;
+}
+
+.tabPill:hover {
+  border-color: #3866f2;
+  color: #3866f2;
+  box-shadow: 0 4px 12px rgba(56, 102, 242, 0.1);
+  transform: translateY(-1px);
+}
+
+.tabActive {
+  background: linear-gradient(135deg, #3866f2 0%, #2152f5 100%);
+  color: #ffffff;
+  border-color: #3866f2;
+  box-shadow: 0 4px 12px rgba(56, 102, 242, 0.25);
+}
+
+.tabIcon {
+  width: 18px;
+  height: 18px;
+}

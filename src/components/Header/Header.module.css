@@ -1,0 +1,158 @@
+.header {
+  height: 52px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  user-select: none;
+}
+
+.leftTabs {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 100%;
+}
+
+.tabItem {
+  font-size: 14px;
+  color: #4e5969;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.tabItem:hover {
+  color: #1d2129;
+}
+
+.tabActive {
+  color: #1d2129;
+  font-weight: 600;
+}
+
+.tabActive::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #2662f0;
+  border-radius: 2px 2px 0 0;
+}
+
+.rightControls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4e5969;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.2s ease;
+}
+
+.iconBtn:hover {
+  background-color: #f2f3f5;
+  color: #1d2129;
+}
+
+.badgeDot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #f53f3f;
+}
+
+.opTabBadge {
+  margin-right: 4px;
+  font-size: 13px;
+}
+
+.badgeNum {
+  position: absolute;
+  top: 2px;
+  right: -2px;
+  background-color: #f53f3f;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 10px;
+  line-height: 1;
+}
+
+.userProfileBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 20px;
+  transition: background-color 0.2s ease;
+}
+
+.userProfileBtn:hover {
+  background-color: #f2f3f5;
+}
+
+.darkAvatarCircle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #1d2129;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.userAvatarHeader {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e5e6eb;
+}
+
+.userNameHeader {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1d2129;
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #4e5969;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.logoutBtn:hover {
+  background-color: #f2f3f5;
+  color: #f53f3f;
+}

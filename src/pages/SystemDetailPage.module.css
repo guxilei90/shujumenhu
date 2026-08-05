@@ -1,0 +1,361 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f7f8fa;
+}
+
+.mainWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin-left: 210px;
+  width: calc(100% - 210px);
+}
+
+.contentCanvas {
+  padding: 24px 32px 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.breadcrumbBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  color: #4e5969;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.backBtn:hover {
+  color: #2662f0;
+}
+
+.breadcrumbDivider {
+  color: #c9cdd4;
+}
+
+.breadcrumbCurrent {
+  color: #1d2129;
+  font-weight: 600;
+}
+
+/* Detail Card Box */
+.detailContainerCard {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #f0f2f5;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+}
+
+.headerCardBanner {
+  background: linear-gradient(135deg, #f0f6ff 0%, #ebf2ff 100%);
+  padding: 28px 32px;
+  border-bottom: 1px solid #e5e6eb;
+}
+
+.headerTopRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.iconTitleBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.systemIconBg {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #ff9c6e 0%, #ff7d00 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(255, 125, 0, 0.25);
+  flex-shrink: 0;
+}
+
+.titleArea {
+  display: flex;
+  flex-direction: column;
+}
+
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sysName {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1d2129;
+  margin: 0;
+}
+
+.statusPillBadge {
+  background-color: #e8f0ff;
+  color: #2662f0;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 12px;
+}
+
+.sysSubtitle {
+  font-size: 14px;
+  color: #4e5969;
+  margin: 6px 0 12px 0;
+}
+
+.tagPillsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tagPill {
+  background-color: #ffffff;
+  color: #4e5969;
+  border: 1px solid #e5e6eb;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+
+.headerActionsGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.primaryActionBtn {
+  background-color: #2662f0;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(38, 98, 240, 0.25);
+  transition: all 0.2s ease;
+}
+
+.primaryActionBtn:hover {
+  background-color: #1652e0;
+  transform: translateY(-1px);
+}
+
+.favoriteBtn {
+  background-color: #ffffff;
+  border: 1px solid #e5e6eb;
+  color: #4e5969;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.favoriteBtn:hover {
+  border-color: #ff7d00;
+  color: #ff7d00;
+}
+
+.favActive {
+  border-color: #ff7d00;
+  color: #ff7d00;
+  background-color: #fff7e6;
+}
+
+/* Sections */
+.sectionsGrid {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.sectionHeading {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1d2129;
+  margin: 0 0 14px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f2f3f5;
+}
+
+.introParagraph {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4e5969;
+  margin: 0;
+}
+
+/* Status Info Grid */
+.statusInfoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  background-color: #f7f8fa;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.statusItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statusLabel {
+  font-size: 12px;
+  color: #86909c;
+}
+
+.statusNormalText {
+  font-size: 14px;
+  font-weight: 600;
+  color: #00b42a;
+}
+
+.statusVal {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d2129;
+}
+
+/* Base Info Grid */
+.infoFieldsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 32px;
+}
+
+.fieldRow {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed #f0f2f5;
+}
+
+.fieldLabel {
+  width: 120px;
+  font-size: 13px;
+  color: #86909c;
+}
+
+.fieldValue {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1d2129;
+}
+
+/* Contact Cards */
+.contactGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.contactCard {
+  background-color: #f7f8fa;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.contactLabel {
+  font-size: 12px;
+  color: #86909c;
+}
+
+.contactValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d2129;
+  margin-top: 2px;
+}
+
+/* Bottom Footer Bar */
+.bottomFooterBar {
+  padding: 20px 32px;
+  background-color: #f7f8fa;
+  border-top: 1px solid #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.cancelFooterBtn {
+  background-color: #ffffff;
+  border: 1px solid #c9cdd4;
+  color: #4e5969;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancelFooterBtn:hover {
+  background-color: #f2f3f5;
+}
+
+.useFooterBtn {
+  background-color: #2662f0;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(38, 98, 240, 0.2);
+  transition: all 0.2s ease;
+}
+
+.useFooterBtn:hover {
+  background-color: #1652e0;
+}

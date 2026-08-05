@@ -1,0 +1,148 @@
+.bannerContainer {
+  width: 100%;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #EBF1FF 0%, #E6EEFF 50%, #DCE8FF 100%);
+  padding: 32px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(56, 102, 242, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.leftContent {
+  max-width: 580px;
+  z-index: 2;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0d1c3c;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2b3e66;
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.featuresRow {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-bottom: 28px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.featureIconBox {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3866f2;
+}
+
+.featureTextGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.featureTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1d2129;
+}
+
+.featureDesc {
+  font-size: 12px;
+  color: #86909c;
+  margin-top: 2px;
+}
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background-color: #d0deff;
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.primaryBtn {
+  background: linear-gradient(135deg, #4f83ff 0%, #3866f2 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 28px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 6px 16px rgba(56, 102, 242, 0.3);
+  transition: all 0.2s ease;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(56, 102, 242, 0.4);
+}
+
+.primaryBtn:active {
+  transform: translateY(0);
+}
+
+.primaryBtn:active {
+  transform: translateY(0);
+}
+
+.favBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 1px solid #e5e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #1d2129;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+}
+
+.favBtn:hover {
+  border-color: #3866f2;
+  color: #f53f3f;
+  transform: scale(1.05);
+}
+
+.favBtnActive {
+  background-color: #fff0f0;
+  border-color: #f53f3f;
+  color: #f53f3f;
+}
+
+.rightIllustration {
+  width: 520px;
+  height: 240px;
+  position: relative;
+}

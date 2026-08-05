@@ -1,0 +1,120 @@
+.moduleCard {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 22px;
+  border: 1px solid #eef2f8;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.iconBadgeFav {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background-color: #fff0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1d2129;
+  margin: 0;
+}
+
+.countTag {
+  font-size: 12px;
+  font-weight: 600;
+  color: #f53f3f;
+  background-color: #fff0f0;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.moreLink {
+  font-size: 13px;
+  color: #86909c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.moreLink:hover {
+  color: #3866f2;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  flex: 1;
+}
+
+.subCard {
+  background: linear-gradient(135deg, #fbfcfe 0%, #f5f8ff 100%);
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #edf1f8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.subCard:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(56, 102, 242, 0.08);
+  border-color: #d6e4ff;
+}
+
+.cardLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d2129;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hoverArrow {
+  color: #86909c;
+  opacity: 0.4;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.subCard:hover .hoverArrow {
+  color: #3866f2;
+  opacity: 1;
+  transform: translate(2px, -2px);
+}

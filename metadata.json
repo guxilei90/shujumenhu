@@ -1,0 +1,6 @@
+{
+  "name": "数据门户首页",
+  "description": "企业级数据门户系统首页，包含系统导航、我的收藏、部门分类、数据资产、AI智能应用与业务系统入口。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
